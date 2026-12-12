@@ -11,7 +11,7 @@ dependencies = [
     "django~=6.1.0",
     "django-admin-env-notice~=1.0.1",
     "django-allauth[mfa]>=65.14.3",
-    "django-axes~=8.3",
+    "django-axes>=8.3,<10.0",
     "django-csp~=4.0",
     "django-extensions~=4.1",
     "django-idempotency-key~=1.3.0",
@@ -56,7 +56,7 @@ dependencies = [
 dev = [
     "coverage[toml]>=7.15.3",
     "coveralls>=4.1.0",
-    "django-debug-toolbar>=7.0,<8.1",
+    "django-debug-toolbar>=7.0,<9.1",
     "django-stubs[compatible-mypy]>=6.0.4",
     # mypy 2.0.0 INTERNAL-ERRORs on this codebase (CI lint.yml mypy job
     # crashed with exit 2). Pin to the stable 1.x line until 2.x is
